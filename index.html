@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CityFix</title>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <header class="header">
+        <div>
+            <div class="logo">🏙 CityFix</div>
+            <div class="subtitle">
+                Умный город рядом с тобой
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h1 id="welcome-title">
+                Привет!
+            </h1>
+
+            <p>
+                Сделаем город удобнее вместе.
+            </p>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span class="stat-icon">🚧</span>
+                <div>
+                    <strong id="problems-count">0</strong>
+                    <span>проблем рядом</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🏆</span>
+                <div>
+                    <strong id="user-level">1</strong>
+                    <span>уровень</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="actions">
+
+            <button
+                class="action-button primary"
+                onclick="reportProblem()"
+            >
+                🚧 Сообщить о проблеме
+            </button>
+
+            <button
+                class="action-button"
+                onclick="openMap()"
+            >
+                🗺 Открыть карту
+            </button>
+
+            <button
+                class="action-button"
+                onclick="openPlaces()"
+            >
+                📍 Найти место
+            </button>
+
+            <button
+                class="action-button"
+                onclick="openProfile()"
+            >
+                🏆 Мой профиль
+            </button>
+
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <button onclick="showHome()">
+            🏠
+            <span>Главная</span>
+        </button>
+
+        <button onclick="openMap()">
+            🗺
+            <span>Карта</span>
+        </button>
+
+        <button onclick="openProfile()">
+            🏆
+            <span>Профиль</span>
+        </button>
+    </nav>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

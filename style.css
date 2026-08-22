@@ -1,0 +1,157 @@
+:root {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --text: #111111;
+    --muted: #737373;
+    --accent: #238bff;
+    --accent-dark: #1671d8;
+    --border: #e4e7eb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+button {
+    font: inherit;
+}
+
+.app {
+    min-height: 100vh;
+    padding-bottom: 90px;
+}
+
+.header {
+    padding: 24px 18px 18px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+main {
+    padding: 0 16px;
+}
+
+.welcome {
+    background: var(--card);
+    border-radius: 22px;
+    padding: 22px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border);
+}
+
+.welcome h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: var(--muted);
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.stat-icon {
+    font-size: 28px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 22px;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.action-button {
+    width: 100%;
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: 16px;
+    padding: 17px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.action-button:active {
+    transform: scale(0.98);
+}
+
+.action-button.primary {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+}
+
+.bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    display: flex;
+    justify-content: space-around;
+
+    padding: 12px 8px;
+
+    background: var(--card);
+    border-top: 1px solid var(--border);
+}
+
+.bottom-nav button {
+    background: none;
+    border: none;
+    color: var(--muted);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 3px;
+
+    cursor: pointer;
+}
+
+.bottom-nav span {
+    font-size: 11px;
+}
